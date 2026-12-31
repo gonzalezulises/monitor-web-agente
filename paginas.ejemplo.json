@@ -1,0 +1,9 @@
+[
+  {
+    "id": "ejemplo",
+    "name": "Página de ejemplo",
+    "url": "https://example.com/",
+    "why": "Interesa cualquier cambio de precio o de condiciones",
+    "watch": ["precio", "plazo", "requisito"]
+  }
+]
